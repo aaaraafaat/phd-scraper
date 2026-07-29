@@ -1,0 +1,49 @@
+{
+  "niches": [
+    "Aviation Human Factors PhD",
+    "Space Astronomy doctoral fellowship",
+    "Human-AI Interaction autonomous systems",
+    "Cognitive Ergonomics pilot training",
+    "Autonomous Systems & Robotics PhD",
+    "Sustainable Aerospace Systems doctoral research"
+  ],
+  "universities": [
+    {
+      "name": "ETH Zurich",
+      "portal_url": "https://www.ethz.ch/en/doctorate.html",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Cranfield University",
+      "portal_url": "https://www.cranfield.ac.uk/research/phd-conditions",
+      "country": "United Kingdom"
+    },
+    {
+      "name": "TU Delft",
+      "portal_url": "https://www.tudelft.nl/en/about-tu-delft/working-at-tu-delft/phd",
+      "country": "Netherlands"
+    },
+    {
+      "name": "Stanford University",
+      "portal_url": "https://gradadmissions.stanford.edu",
+      "country": "United States"
+    }
+  ],
+  "grant_portals": [
+    {
+      "agency": "NSF Award Search",
+      "url": "https://www.nsf.gov/awardsearch/",
+      "category": "Aerospace & Human Factors"
+    },
+    {
+      "agency": "EU Horizon Europe",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
+      "category": "Space & Defense"
+    },
+    {
+      "agency": "UKRI Funding Portal",
+      "url": "https://www.ukri.org/opportunity/",
+      "category": "Engineering & Robotics"
+    }
+  ]
+}
